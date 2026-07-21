@@ -3,20 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineExplorer - Movie & TV Show Finder</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
 <body>
-    <h1>CineExplorer</h1>
-
-    <div id="" class="">
-        <input type="text" placeholder="Search for Movies / TV-Shows...">
-        <button>Search</button>
-    </div>
+    <header class="app-header">
+        <div class="brand">
+            <i class="fa-solid fa-clapperboard brand-icon"></i>
+            <h1>CineExplorer</h1>
+        </div>
+        <p class="tagline">Discover movies, TV shows, and cast details with real-time ratings.</p>
+        
+        <div class="search-container">
+            <div class="search-box-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-field-icon"></i>
+                <input type="text" placeholder="Search for Movies / TV-Shows...">
+            </div>
+            <button id="search-btn">Search</button>
+        </div>
+    </header>
 
     <div id="container">
         <div id="list">
-
+            <!-- Cards will be dynamically injected here -->
         </div>
     </div>
 
